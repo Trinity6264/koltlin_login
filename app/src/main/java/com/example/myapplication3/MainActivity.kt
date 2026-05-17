@@ -50,7 +50,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             MyApplication3Theme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    LoginPage(modifier = Modifier.padding(innerPadding), vm = vm)
+                    LoginPage( modifier = Modifier.padding(innerPadding), vm = vm)
                 }
             }
         }
